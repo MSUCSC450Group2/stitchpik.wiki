@@ -2,7 +2,7 @@
 
 
 ###Just getting started?
-Check out this [wiki](https://github.com/donnell74/msuacm-website/wiki/Creating-Your-Git-Repo)
+Check out this [wiki](https://github.com/MSUCSC450Group2/KnittingWithPython/wiki/Creating-Your-Own-Repo)
 
 ###Merging changes
-Check out this [wiki](https://github.com/donnell74/msuacm-website/wiki/Merging-Changes)
+Check out this [wiki](https://github.com/MSUCSC450Group2/KnittingWithPython/wiki/Merging-Code)
