@@ -6,3 +6,6 @@ Check out this [wiki](https://github.com/MSUCSC450Group2/KnittingWithPython/wiki
 
 ###Merging changes
 Check out this [wiki](https://github.com/MSUCSC450Group2/KnittingWithPython/wiki/Merging-Code)
+
+### Resetting your repo 
+Check out this [wiki](https://github.com/MSUCSC450Group2/KnittingWithPython/wiki/Hard-Resetting-Your-Repo)
